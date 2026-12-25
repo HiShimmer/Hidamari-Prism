@@ -1,0 +1,42 @@
+{
+  "name": "hidamari-prism",
+  "version": "0.4.0",
+  "description": "Hidamari · Deep Autumn. Unofficial Windows theme derived from XiGuaOhh/codex-prism and RMvdesi/obsidian-prism.",
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "author": "XiGuaOhh (Ported from RMvdesi/obsidian-prism)",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "launch": "node bin/hidamari.mjs launch",
+    "stop": "node bin/hidamari.mjs stop",
+    "status": "node bin/codex-prism.mjs status",
+    "doctor": "node bin/codex-prism.mjs doctor",
+    "probe": "node bin/codex-prism.mjs probe",
+    "test": "node --test test/*.test.mjs",
+    "test:renderer": "node --test test/renderer.browser.mjs",
+    "test:gates": "node src/tools/privacy-gate.mjs",
+    "check": "node bin/hidamari.mjs check",
+    "check:ui": "node src/tools/probe-codex-compat.mjs"
+  },
+  "keywords": [
+    "codex",
+    "openai-codex",
+    "theme",
+    "optical-ui",
+    "wallpaper",
+    "obsidian-prism",
+    "cdp",
+    "gpl-3.0"
+  ],
+  "private": true,
+  "hidamariModified": "2026-12-25",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HiShimmer/Hidamari-Prism.git"
+  },
+  "contributors": [
+    "HiShimmer"
+  ]
+}

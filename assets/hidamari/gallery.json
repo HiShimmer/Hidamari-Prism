@@ -1,0 +1,65 @@
+[
+  {
+    "id": "@autumn",
+    "name": "深秋 · 静景",
+    "mime": "image/png",
+    "media": {
+      "file": "assets/hidamari/autumn.png",
+      "size": 1865248,
+      "sha256": "9d5118a2d99a4e1ace50f6ddb1de437b2883f6c558ac88d077fdc5baa4de40d1"
+    },
+    "poster": {
+      "file": "assets/hidamari/still.jpg",
+      "size": 16052,
+      "sha256": "0aebb8c45b3920bc5fc58e2397ea377a82892c616562a1bd5147bad0f4bd5a55"
+    }
+  },
+  {
+    "id": "@autumn-calm",
+    "name": "深秋 · 无落叶",
+    "mime": "video/mp4",
+    "fps": 24,
+    "media": {
+      "file": "assets/hidamari/陽だまり_深秋_无落叶_2K_无缝循环.mp4",
+      "size": 6419479,
+      "sha256": "841c417684355ac2f54e062ad9fcdf58d54efdaaea7f344a1e85e2e0f170a3fd"
+    },
+    "poster": {
+      "file": "assets/hidamari/calm.jpg",
+      "size": 9064,
+      "sha256": "34b760a0ab8828e18e5200ad3bfaa3cdfeccf7300964de7e08eac123045892dd"
+    }
+  },
+  {
+    "id": "@autumn-leaves",
+    "name": "深秋 · 有落叶",
+    "mime": "video/mp4",
+    "fps": 24,
+    "media": {
+      "file": "assets/hidamari/陽だまり_深秋_有落叶_2K_无缝循环.mp4",
+      "size": 6765338,
+      "sha256": "45918772ea478c883a8e4c22f6a9f4146dad6deb10cededc45c6cee006a0f873"
+    },
+    "poster": {
+      "file": "assets/hidamari/leaves.jpg",
+      "size": 11668,
+      "sha256": "d6142c7505964ff602deff3859689b98b58cce2faffbb95ca753577b992c249e"
+    }
+  },
+  {
+    "id": "@autumn-breeze",
+    "name": "深秋 · 疏叶",
+    "mime": "video/mp4",
+    "fps": 24,
+    "media": {
+      "file": "assets/hidamari/autumn-breeze.mp4",
+      "size": 11340372,
+      "sha256": "76532fbb98146e351859357a64405918a6f7494c07a61ff20f71519738bff993"
+    },
+    "poster": {
+      "file": "assets/hidamari/breeze.jpg",
+      "size": 9404,
+      "sha256": "ff37a3ad391b95fcde902a9d065e71f8ec78dc37e06b7ef4f2a4becf409181a3"
+    }
+  }
+]
